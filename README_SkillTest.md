@@ -8,7 +8,7 @@ This project provisions AWS cloud infrastructure using Terraform and deploys a c
 
 2. Architecture & Service Breakdown
 
-![alt text](diagram.svg)
+![Alt text description](./Arch_swami.svg)
 
 Containerized Services & Docker Hub Images
 
@@ -33,7 +33,7 @@ Containerized Services & Docker Hub ImagesExport to Sheets
 3. Repository Structure
 
 Show Code
-![alt text](repo.svg)
+![Alt text description](./repo_swami.svg)
 
 4. Step-by-Step Implementation
 
